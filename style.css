@@ -1,0 +1,58 @@
+html,body{
+
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.sub-ground{
+
+    width: 100%;
+    height: 450px;
+    background-color: green;
+    position: relative;
+    /* overflow: hidden; */
+}
+/* .ground */
+.ground{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.member{
+
+    position: absolute;
+    background-color: red;
+    width: 30px;
+    height: 30px;
+    z-index: 1;
+    box-shadow: rgba(0,0,0,0.15) 0px 1px;
+}
+
+.food{
+
+    position: absolute;
+    background-color: yellow;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(255,223,0,0);
+    animation: sunlight 1s  ease-in-out infinite;
+}
+
+@keyframes sunlight{
+
+    0% {
+        box-shadow: 0 0 20px rgba(255,223,0,0.4),0 0   40px   rgba(255,180,0, 0.2);
+    }
+
+    50%{
+
+        box-shadow:  10px 10px 25px  rgba(255 , 200  ,0 , 0.5),  -10px  -10px  30px   rgba(255 , 255 ,100,0.3);
+    }
+
+    100%{
+        box-shadow: 0 0 15px  rgba(255,240,120,0.4),  5px  5px 25px  rgba(255,190,0,0.3);
+    }
+}
